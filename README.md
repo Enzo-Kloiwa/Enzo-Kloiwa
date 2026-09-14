@@ -1,6 +1,6 @@
 # Enzo Yugi Kloiwa
 
-Me chamo Enzo Yugi Kloiwa, tenho 20 anos e sou de Jaguariúna-SP, estou cursando Ciência da Computação na FIAP. Sou apaixonado por tecnologia e busco sempre me manter atualizado em relação ao atual cenário da tecnologia no mundo!
+Me chamo Enzo Yugi Kloiwa, tenho 21 anos e sou de Jaguariúna-SP, estou cursando Ciência da Computação na FIAP. Sou curioso com tecnologia e busco sempre me manter atualizado em relação ao atual cenário da tecnologia no mundo.
 
 
 ### Linguagens e Tecnologias
