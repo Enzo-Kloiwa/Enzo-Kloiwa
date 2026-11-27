@@ -78,5 +78,11 @@ class Enzo:
 ---
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Enzo-Kloiwa/Enzo-Kloiwa/output/snake.svg" />
+</p>
+
+---
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC97,40:1A8F6A,100:0D1117&height=110&section=footer" />
 </p>
